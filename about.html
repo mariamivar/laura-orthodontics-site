@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Обо мне — Лаура Магкаева, врач-ортодонт</title>
+<meta name="description" content="Лаура Магкаева — врач-ортодонт с 8-летним опытом. Исправление прикуса любой сложности: брекет-системы, элайнеры, цифровое планирование лечения.">
+<link rel="canonical" href="https://example.ru/about.html">
+<meta name="theme-color" content="#f8f9fa">
+
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Обо мне — Лаура Магкаева, врач-ортодонт">
+<meta property="og:description" content="Лаура Магкаева — врач-ортодонт с 8-летним опытом. Исправление прикуса любой сложности: брекет-системы, элайнеры, цифровое планирование лечения.">
+<meta property="og:url" content="https://example.ru/about.html">
+<meta property="og:image" content="https://example.ru/img/og-cover.jpg">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<!-- Шрифты: Manrope вместо Hanken Grotesk — тот не покрывает базовую кириллицу -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&display=swap">
+
+<link rel="stylesheet" href="styles.css">
+
+<!-- Микроразметка: врач + организация. Даёт расширенный сниппет в поиске -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Physician",
+  "name": "Магкаева Лаура",
+  "jobTitle": "Врач-ортодонт",
+  "medicalSpecialty": "Dentistry",
+  "url": "https://example.ru/",
+  "image": "https://example.ru/img/laura-portrait.jpg",
+  "telephone": "{{ТЕЛЕФОН}}",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Москва",
+    "streetAddress": "{{АДРЕС_КЛИНИКИ}}",
+    "addressCountry": "RU"
+  },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "МГМСУ им. А. И. Евдокимова" },
+    { "@type": "CollegeOrUniversity", "name": "Центральная государственная медицинская академия" }
+  ],
+  "sameAs": ["https://www.instagram.com/ortho.laura?hvrq=OW04bmRhc2dzNWEy&utm_source=qr"]
+}
+</script>
+</head>
+
+<body>
+<a class="skip-link" href="#main">К основному содержанию</a>
+
+<!-- ================= Шапка ================= -->
+<header class="header">
+  <div class="container header__inner">
+    <a class="logo" href="index.html">Лаура Магкаева</a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a class="nav__link" href="index.html">Главная</a>
+      <a class="nav__link" href="about.html" aria-current="page">Обо мне</a>
+      <a class="nav__link" href="services.html">Услуги</a>
+      <a class="nav__link" href="technology.html">Технологии</a>
+      <a class="nav__link" href="cases.html">Результаты</a>
+    </nav>
+
+    <div class="header__actions">
+      <a class="btn btn--primary" href="index.html#booking">Записаться</a>
+      <button class="burger" type="button"
+              aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-menu" id="mobile-menu" hidden aria-label="Мобильная навигация">
+      <a class="nav__link" href="index.html">Главная</a>
+      <a class="nav__link" href="about.html" aria-current="page">Обо мне</a>
+      <a class="nav__link" href="services.html">Услуги</a>
+      <a class="nav__link" href="technology.html">Технологии</a>
+      <a class="nav__link" href="cases.html">Результаты</a>
+</nav>
+
+<!-- ================= Контент ================= -->
+<main id="main">
+  <div class="container section">
+    <div class="grid-12" style="align-items:start;">
+
+      <!-- Портрет -->
+      <figure class="frame frame--corner col-media" style="margin:0;">
+        <img class="portrait"
+             src="img/laura-portrait.jpg"
+             srcset="img/laura-portrait-600.jpg 600w, img/laura-portrait.jpg 848w"
+             sizes="(min-width: 768px) 33vw, 100vw"
+             width="848" height="1131"
+             fetchpriority="high" decoding="async"
+             alt="Врач-ортодонт Лаура Магкаева в белом халате в кабинете клиники">
+      </figure>
+
+      <!-- Текст -->
+      <div class="col-text stack">
+        <p class="label muted">Доктор</p>
+
+        <h1 class="display-lg" style="--flow:16px;">
+          Экспертный подход<br>к вашей улыбке
+        </h1>
+
+        <section class="rule-left" style="--flow:40px;" aria-labelledby="bio-h">
+          <h2 id="bio-h" class="visually-hidden">Кратко о враче</h2>
+          <p class="body-lg text-variant">
+            Лаура Магкаева — врач-ортодонт с 8-летним опытом работы.
+            Специализируется на сложных случаях исправления прикуса
+            с использованием передовых биомеханических методик и элайнеров.
+          </p>
+        </section>
+
+        <section class="rule-left" style="--flow:40px;" aria-labelledby="edu-h">
+          <h2 id="edu-h" class="label muted" style="margin-bottom:16px;">Образование</h2>
+          <dl class="timeline">
+            <div class="timeline__row">
+              <dt><time datetime="2019">2019</time></dt>
+              <dd class="body-md">МГМСУ им. А. И. Евдокимова — стоматология</dd>
+            </div>
+            <div class="timeline__row">
+              <dt><time datetime="2021">2021</time></dt>
+              <dd class="body-md">Центральная государственная медицинская академия — ординатура по ортодонтии</dd>
+            </div>
+          </dl>
+          <p style="margin-top:24px;">
+            <a class="btn btn--technical" href="diplomas.html">Дипломы и сертификаты</a>
+          </p>
+        </section>
+
+        <figure class="quote" style="--flow:48px; margin:0;">
+          <span class="quote__mark" aria-hidden="true">«</span>
+          <blockquote>
+            Ортодонтия — это пересечение точной науки и безупречной эстетики.
+          </blockquote>
+          <cite>Лаура Магкаева</cite>
+        </figure>
+
+        <p style="--flow:40px;">
+          <a class="btn btn--primary" href="index.html#booking">Записаться на консультацию</a>
+        </p>
+
+        <p class="disclaimer" style="--flow:40px;">
+          Имеются противопоказания. Необходима консультация специалиста.
+        </p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- ================= Подвал ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <p class="headline-md" style="color:#fff;">Лаура Магкаева</p>
+        <p class="body-md" style="color:#b6b8ba; margin-top:12px;">
+          Ортодонтия высшей категории. Интеграция биомеханики и эстетики.
+        </p>
+      </div>
+
+      <nav class="footer__links" aria-label="Разделы сайта">
+        <a href="index.html">Главная</a>
+        <a href="about.html">Обо мне</a>
+        <a href="services.html">Услуги</a>
+        <a href="technology.html">Технологии</a>
+        <a href="cases.html">Результаты</a>
+      </nav>
+
+      <nav class="footer__links" aria-label="Документы и контакты">
+        <a href="https://t.me/lauralauralaurala" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="https://www.instagram.com/ortho.laura?hvrq=OW04bmRhc2dzNWEy&amp;utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://wa.me/79150422404" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="tel:+79150422404">Позвонить: +7 915 042-24-04</a>
+        <a href="diplomas.html">Дипломы и сертификаты</a>
+        <a href="privacy.html">Политика конфиденциальности</a>
+      </nav>
+    </div>
+
+    <!-- Обязательные для медицинского сайта реквизиты -->
+    <div class="footer__legal">
+      <p>Имеются противопоказания. Необходима консультация специалиста.</p>
+      <p>
+        Услуги оказываются в {{НАЗВАНИЕ_КЛИНИКИ}}.
+        Лицензия № {{НОМЕР_ЛИЦЕНЗИИ}} от {{ДАТА_ЛИЦЕНЗИИ}}, выдана Росздравнадзором.
+        ИНН {{ИНН}}, ОГРН {{ОГРН}}.
+      </p>
+      <p>© 2026 Лаура Магкаева. Информация на сайте не является публичной офертой.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Мобильное меню: раньше навигация просто скрывалась и была недоступна с телефона
+  (function () {
+    const burger = document.querySelector('.burger');
+    const menu = document.getElementById('mobile-menu');
+    if (!burger || !menu) return;
+
+    burger.addEventListener('click', function () {
+      const open = burger.getAttribute('aria-expanded') === 'true';
+      burger.setAttribute('aria-expanded', String(!open));
+      burger.setAttribute('aria-label', open ? 'Открыть меню' : 'Закрыть меню');
+      menu.hidden = open;
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !menu.hidden) {
+        burger.click();
+        burger.focus();
+      }
+    });
+  })();
+</script>
+</body>
+</html>

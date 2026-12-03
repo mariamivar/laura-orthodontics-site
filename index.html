@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Лаура Магкаева — врач-ортодонт. Исправление прикуса в Москве</title>
+<meta name="description" content="Врач-ортодонт Лаура Магкаева: брекет-системы, элайнеры, цифровое планирование лечения. Исправление прикуса любой сложности. Запись на первичную консультацию.">
+<link rel="canonical" href="https://example.ru/">
+<meta name="theme-color" content="#f8f9fa">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Лаура Магкаева — врач-ортодонт. Исправление прикуса в Москве">
+<meta property="og:description" content="Врач-ортодонт Лаура Магкаева: брекет-системы, элайнеры, цифровое планирование лечения. Исправление прикуса любой сложности. Запись на первичную консультацию.">
+<meta property="og:url" content="https://example.ru/">
+<meta property="og:image" content="https://example.ru/img/og-cover.jpg">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<!-- Шрифты: Manrope вместо Hanken Grotesk — тот не покрывает базовую кириллицу -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&display=swap">
+
+<link rel="stylesheet" href="styles.css">
+
+<!-- Микроразметка: врач + организация. Даёт расширенный сниппет в поиске -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Physician",
+  "name": "Магкаева Лаура",
+  "jobTitle": "Врач-ортодонт",
+  "medicalSpecialty": "Dentistry",
+  "url": "https://example.ru/",
+  "image": "https://example.ru/img/laura-portrait.jpg",
+  "telephone": "{{ТЕЛЕФОН}}",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Москва",
+    "streetAddress": "{{АДРЕС_КЛИНИКИ}}",
+    "addressCountry": "RU"
+  },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "МГМСУ им. А. И. Евдокимова" },
+    { "@type": "CollegeOrUniversity", "name": "Центральная государственная медицинская академия" }
+  ],
+  "availableService": [
+    { "@type": "MedicalProcedure", "name": "Лечение на элайнерах" },
+    { "@type": "MedicalProcedure", "name": "Лечение на брекет-системах" },
+    { "@type": "MedicalProcedure", "name": "Ортодонтическая подготовка к протезированию" },
+    { "@type": "MedicalProcedure", "name": "Детская ортодонтия" }
+  ],
+  "sameAs": ["https://www.instagram.com/ortho.laura?hvrq=OW04bmRhc2dzNWEy&utm_source=qr"]
+}
+</script>
+</head>
+
+<body>
+<a class="skip-link" href="#main">К основному содержанию</a>
+
+<!-- ================= Шапка ================= -->
+<header class="header">
+  <div class="container header__inner">
+    <a class="logo" href="index.html">Лаура Магкаева</a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a class="nav__link" href="index.html" aria-current="page">Главная</a>
+      <a class="nav__link" href="about.html">Обо мне</a>
+      <a class="nav__link" href="services.html">Услуги</a>
+      <a class="nav__link" href="technology.html">Технологии</a>
+      <a class="nav__link" href="cases.html">Результаты</a>
+    </nav>
+
+    <div class="header__actions">
+      <a class="btn btn--primary" href="#booking">Записаться</a>
+      <button class="burger" type="button"
+              aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-menu" id="mobile-menu" hidden aria-label="Мобильная навигация">
+      <a class="nav__link" href="index.html" aria-current="page">Главная</a>
+      <a class="nav__link" href="about.html">Обо мне</a>
+      <a class="nav__link" href="services.html">Услуги</a>
+      <a class="nav__link" href="technology.html">Технологии</a>
+      <a class="nav__link" href="cases.html">Результаты</a>
+</nav>
+
+<main id="main">
+
+  <!-- Первый экран -->
+  <section class="container section" aria-labelledby="hero-h">
+    <div class="grid-12" style="align-items:center;">
+      <div class="col-text stack" style="padding-left:0;">
+        <p class="label muted">Ортодонтия · Москва</p>
+        <h1 id="hero-h" class="display-lg" style="--flow:16px;">
+          Прикус, рассчитанный до микрона
+        </h1>
+        <p class="body-lg text-variant" style="--flow:24px;">
+          Брекет-системы и элайнеры для взрослых и детей. Каждый этап лечения
+          планируется в цифре: вы видите результат до того, как он начнётся.
+        </p>
+        <div style="--flow:32px; display:flex; flex-wrap:wrap; gap:12px;">
+          <a class="btn btn--primary" href="#booking">Записаться на консультацию</a>
+          <a class="btn btn--technical" href="cases.html">Смотреть случаи</a>
+        </div>
+      </div>
+
+      <figure class="frame col-media" style="margin:0;">
+        <img class="portrait"
+             src="img/laura-portrait.jpg"
+             srcset="img/laura-portrait-600.jpg 600w, img/laura-portrait.jpg 848w"
+             sizes="(min-width: 768px) 40vw, 100vw"
+             width="848" height="1131"
+             fetchpriority="high"
+             alt="Врач-ортодонт Лаура Магкаева в кабинете клиники">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Направления -->
+  <section class="container section" aria-labelledby="dir-h">
+    <h2 id="dir-h" class="headline-lg" style="margin-bottom:32px;">Основные направления</h2>
+
+    <div class="cards">
+      <article class="card">
+        <p class="label accent">Элайнеры</p>
+        <h3 class="headline-md" style="margin:12px 0;">Незаметная коррекция</h3>
+        <p class="body-md text-variant">
+          Прозрачные каппы с прогнозируемым результатом. Подходят тем, кто не готов
+          менять внешний вид на время лечения.
+        </p>
+      </article>
+
+      <article class="card">
+        <p class="label accent">Брекет-системы</p>
+        <h3 class="headline-md" style="margin:12px 0;">Самолигирующие и керамические</h3>
+        <p class="body-md text-variant">
+          Проверенный метод для сложных случаев: работает там, где возможностей
+          капп уже недостаточно.
+        </p>
+      </article>
+
+      <article class="card">
+        <p class="label accent">Подготовка к протезированию</p>
+        <h3 class="headline-md" style="margin:12px 0;">Работа в связке со смежными врачами</h3>
+        <p class="body-md text-variant">
+          Создание условий для виниров, коронок и имплантатов — чтобы ортопед
+          получил правильную опору.
+        </p>
+      </article>
+
+      <article class="card">
+        <p class="label accent">Детская ортодонтия</p>
+        <h3 class="headline-md" style="margin:12px 0;">Коррекция на этапе роста</h3>
+        <p class="body-md text-variant">
+          Съёмные и несъёмные аппараты, которые направляют развитие
+          челюстно-лицевого аппарата вовремя.
+        </p>
+      </article>
+    </div>
+
+    <p style="margin-top:32px;">
+      <a class="btn btn--technical" href="services.html">Подробнее об услугах</a>
+    </p>
+  </section>
+
+  <!-- Этапы: реальная последовательность, поэтому нумерация оправдана -->
+  <section class="container section" aria-labelledby="flow-h">
+    <h2 id="flow-h" class="headline-lg" style="margin-bottom:32px;">Как проходит лечение</h2>
+
+    <ol class="steps">
+      <li class="step">
+        <p class="label muted">Шаг 01</p>
+        <h3 class="headline-md" style="margin:8px 0;">Консультация</h3>
+        <p class="body-md text-variant">Осмотр и разбор того, что вас беспокоит.</p>
+      </li>
+      <li class="step">
+        <p class="label muted">Шаг 02</p>
+        <h3 class="headline-md" style="margin:8px 0;">Диагностика</h3>
+        <p class="body-md text-variant">КЛКТ, фотопротокол, сканирование челюстей.</p>
+      </li>
+      <li class="step">
+        <p class="label muted">Шаг 03</p>
+        <h3 class="headline-md" style="margin:8px 0;">План лечения</h3>
+        <p class="body-md text-variant">Цифровая модель результата, сроки и стоимость.</p>
+      </li>
+      <li class="step">
+        <p class="label muted">Шаг 04</p>
+        <h3 class="headline-md" style="margin:8px 0;">Результат</h3>
+        <p class="body-md text-variant">Контрольные визиты и ретенция после снятия.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- Запись -->
+  <section class="container section" id="booking" aria-labelledby="cta-h">
+    <div class="cta">
+      <div class="cta__media">
+        <img src="img/clinic.jpg" width="1024" height="768" loading="lazy"
+             alt="Комплект прозрачных элайнеров на стерильном лотке">
+      </div>
+      <div class="cta__body">
+        <h2 id="cta-h" class="headline-lg">Начать лечение</h2>
+        <p class="body-lg text-variant" style="margin:16px 0 28px;">
+          Запишитесь на первичную консультацию — на ней составим индивидуальный план.
+        </p>
+
+        <!-- Форма записи.
+             Пока FORM_ENDPOINT в скрипте ниже пустой, отправка не уходит никуда
+             и пользователь видит об этом честное сообщение. Впишите туда адрес
+             обработчика (CRM, форма клиники, сервис вроде Formspree) — и форма заработает. -->
+        <form class="form" id="booking-form" novalidate>
+          <div class="field">
+            <label for="f-name">Имя</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          </div>
+
+          <div class="field">
+            <label for="f-phone">Телефон</label>
+            <input id="f-phone" name="phone" type="tel" inputmode="tel"
+                   autocomplete="tel" placeholder="+7 999 000-00-00" required>
+          </div>
+
+          <div class="field">
+            <label for="f-comment">Что вас беспокоит <span class="muted">— необязательно</span></label>
+            <textarea id="f-comment" name="comment" rows="3"></textarea>
+          </div>
+
+          <!-- Согласие обязательно: без него собирать телефон нельзя (152-ФЗ) -->
+          <div class="checkbox">
+            <input id="f-consent" name="consent" type="checkbox" required>
+            <label for="f-consent">
+              Согласен(на) на обработку персональных данных в соответствии с
+              <a href="privacy.html">политикой конфиденциальности</a>
+            </label>
+          </div>
+
+          <button class="btn btn--primary" type="submit">Отправить заявку</button>
+          <p class="form__status" id="booking-status" role="status" aria-live="polite" hidden></p>
+        </form>
+
+        <p class="body-md text-variant" style="margin-top:24px;">
+          Свяжитесь удобным способом:
+          <a class="link" href="https://www.instagram.com/ortho.laura?hvrq=OW04bmRhc2dzNWEy&amp;utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram</a> ·
+          <a class="link" href="https://wa.me/79150422404" target="_blank" rel="noopener noreferrer">WhatsApp</a> ·
+          <a class="link" href="tel:+79150422404">+7 915 042-24-04</a> · <a class="link" href="https://t.me/lauralauralaurala" target="_blank" rel="noopener noreferrer">Telegram</a>
+        </p>
+
+        <p class="disclaimer" style="margin-top:28px;">
+          Имеются противопоказания. Необходима консультация специалиста.
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= Подвал ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <p class="headline-md" style="color:#fff;">Лаура Магкаева</p>
+        <p class="body-md" style="color:#b6b8ba; margin-top:12px;">
+          Ортодонтия высшей категории. Интеграция биомеханики и эстетики.
+        </p>
+      </div>
+
+      <nav class="footer__links" aria-label="Разделы сайта">
+        <a href="index.html">Главная</a>
+        <a href="about.html">Обо мне</a>
+        <a href="services.html">Услуги</a>
+        <a href="technology.html">Технологии</a>
+        <a href="cases.html">Результаты</a>
+      </nav>
+
+      <nav class="footer__links" aria-label="Документы и контакты">
+        <a href="https://t.me/lauralauralaurala" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="https://www.instagram.com/ortho.laura?hvrq=OW04bmRhc2dzNWEy&amp;utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://wa.me/79150422404" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="tel:+79150422404">Позвонить: +7 915 042-24-04</a>
+        <a href="diplomas.html">Дипломы и сертификаты</a>
+        <a href="privacy.html">Политика конфиденциальности</a>
+      </nav>
+    </div>
+
+    <!-- Обязательные для медицинского сайта реквизиты -->
+    <div class="footer__legal">
+      <p>Имеются противопоказания. Необходима консультация специалиста.</p>
+      <p>
+        Услуги оказываются в {{НАЗВАНИЕ_КЛИНИКИ}}.
+        Лицензия № {{НОМЕР_ЛИЦЕНЗИИ}} от {{ДАТА_ЛИЦЕНЗИИ}}, выдана Росздравнадзором.
+        ИНН {{ИНН}}, ОГРН {{ОГРН}}.
+      </p>
+      <p>© 2026 Лаура Магкаева. Информация на сайте не является публичной офертой.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Обработка формы записи.
+  // FORM_ENDPOINT пустой — значит обработчик ещё не подключён: форма не делает вид,
+  // что заявка ушла, а честно сообщает об этом. Впишите сюда адрес приёмника
+  // (CRM, форма клиники, сервис вроде Formspree) — и отправка заработает.
+  (function () {
+    const FORM_ENDPOINT = '';
+
+    const form = document.getElementById('booking-form');
+    const status = document.getElementById('booking-status');
+    if (!form || !status) return;
+
+    function show(text, kind) {
+      status.textContent = text;
+      status.hidden = false;
+      status.className = 'form__status form__status--' + kind;
+    }
+
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      if (!form.reportValidity()) return;
+
+      if (!FORM_ENDPOINT) {
+        show('Форма ещё не подключена к обработчику. Свяжитесь, пожалуйста, через WhatsApp или Instagram.', 'warn');
+        return;
+      }
+
+      const button = form.querySelector('button[type="submit"]');
+      button.disabled = true;
+      show('Отправляем…', 'info');
+
+      try {
+        const res = await fetch(FORM_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Accept': 'application/json' },
+          body: new FormData(form)
+        });
+        if (!res.ok) throw new Error(res.status);
+        form.reset();
+        show('Заявка отправлена. Мы свяжемся с вами в ближайшее время.', 'ok');
+      } catch (err) {
+        show('Не удалось отправить заявку. Попробуйте ещё раз или свяжитесь через WhatsApp или Instagram.', 'error');
+      } finally {
+        button.disabled = false;
+      }
+    });
+  })();
+</script>
+
+<script>
+  // Мобильное меню: раньше навигация просто скрывалась и была недоступна с телефона
+  (function () {
+    const burger = document.querySelector('.burger');
+    const menu = document.getElementById('mobile-menu');
+    if (!burger || !menu) return;
+
+    burger.addEventListener('click', function () {
+      const open = burger.getAttribute('aria-expanded') === 'true';
+      burger.setAttribute('aria-expanded', String(!open));
+      burger.setAttribute('aria-label', open ? 'Открыть меню' : 'Закрыть меню');
+      menu.hidden = open;
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !menu.hidden) {
+        burger.click();
+        burger.focus();
+      }
+    });
+  })();
+</script>
+</body>
+</html>

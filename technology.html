@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Технологии — цифровое планирование лечения | Лаура Магкаева</title>
+<meta name="description" content="КЛКТ, интраоральное сканирование, виртуальный сетап и фотопротокол: как планируется ортодонтическое лечение у врача Лауры Магкаевой.">
+<link rel="canonical" href="https://example.ru/technology.html">
+<meta name="theme-color" content="#f8f9fa">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Технологии — цифровое планирование лечения | Лаура Магкаева">
+<meta property="og:description" content="КЛКТ, интраоральное сканирование, виртуальный сетап и фотопротокол: как планируется ортодонтическое лечение у врача Лауры Магкаевой.">
+<meta property="og:url" content="https://example.ru/technology.html">
+<meta property="og:image" content="https://example.ru/img/og-cover.jpg">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<!-- Шрифты: Manrope вместо Hanken Grotesk — тот не покрывает базовую кириллицу -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&display=swap">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<a class="skip-link" href="#main">К основному содержанию</a>
+
+<!-- ================= Шапка ================= -->
+<header class="header">
+  <div class="container header__inner">
+    <a class="logo" href="index.html">Лаура Магкаева</a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a class="nav__link" href="index.html">Главная</a>
+      <a class="nav__link" href="about.html">Обо мне</a>
+      <a class="nav__link" href="services.html">Услуги</a>
+      <a class="nav__link" href="technology.html" aria-current="page">Технологии</a>
+      <a class="nav__link" href="cases.html">Результаты</a>
+    </nav>
+
+    <div class="header__actions">
+      <a class="btn btn--primary" href="index.html#booking">Записаться</a>
+      <button class="burger" type="button"
+              aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-menu" id="mobile-menu" hidden aria-label="Мобильная навигация">
+      <a class="nav__link" href="index.html">Главная</a>
+      <a class="nav__link" href="about.html">Обо мне</a>
+      <a class="nav__link" href="services.html">Услуги</a>
+      <a class="nav__link" href="technology.html" aria-current="page">Технологии</a>
+      <a class="nav__link" href="cases.html">Результаты</a>
+</nav>
+
+<main id="main">
+  <section class="container section" aria-labelledby="h1">
+    <div class="stack" style="max-width:72ch;">
+      <p class="label muted">Технологии</p>
+      <h1 id="h1" class="display-lg" style="--flow:16px;">Лечение,<br>рассчитанное заранее</h1>
+      <p class="body-lg text-variant" style="--flow:24px;">
+        Каждое перемещение зуба планируется в цифре до первого визита в кресло.
+        Это снижает число неожиданностей по ходу лечения и делает сроки
+        предсказуемыми.
+      </p>
+    </div>
+  </section>
+
+  <!-- Bento-сетка: раскладка перенесена из макета «Технологии» -->
+  <section class="container section" aria-labelledby="tech-h">
+    <h2 id="tech-h" class="visually-hidden">Оборудование и методы</h2>
+
+    <div class="bento">
+      <article class="bento__item bento__item--4 card">
+        <p class="label muted">01 / Диагностика</p>
+        <h3 class="headline-md" style="margin:12px 0;">КЛКТ</h3>
+        <p class="body-md text-variant">
+          Конусно-лучевая томография показывает положение корней, состояние кости
+          и суставов — то, что не видно на обычном снимке и на модели.
+        </p>
+      </article>
+
+      <article class="bento__item bento__item--4 card">
+        <p class="label muted">02 / Слепки</p>
+        <h3 class="headline-md" style="margin:12px 0;">Интраоральное сканирование</h3>
+        <p class="body-md text-variant">
+          Цифровой слепок вместо слепочной массы: без рвотного рефлекса,
+          с точностью, которую не теряет модель при хранении.
+        </p>
+      </article>
+
+      <article class="bento__item bento__item--4 card">
+        <p class="label muted">03 / 3D-моделирование</p>
+        <h3 class="headline-md" style="margin:12px 0;">Виртуальный сетап</h3>
+        <p class="body-md text-variant">
+          Модель конечного положения зубов, которую вы видите до старта лечения.
+          На ней же считаются сроки и количество этапов.
+        </p>
+        <!-- Тонкий линейный индикатор вместо круглых иконок — так задано в DESIGN.md -->
+        <div class="meter" style="margin-top:24px;" aria-hidden="true"><span style="width:33%;"></span></div>
+      </article>
+
+      <article class="bento__item bento__item--8 card card--media">
+        <figure class="card__media">
+          <img src="img/aligners-tray.jpg" width="1408" height="768" loading="lazy"
+               alt="Комплект прозрачных элайнеров на стерильном лотке">
+        </figure>
+        <div class="card__text">
+          <p class="label muted">04 / Инструментарий</p>
+          <h3 class="headline-md" style="margin:12px 0;">Элайнеры и брекет-системы</h3>
+          <ul class="ticks">
+            <li>Самолигирующие металлические системы</li>
+            <li>Керамические брекеты под цвет эмали</li>
+            <li>Прозрачные каппы (элайнеры)</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="bento__item bento__item--4 card">
+        <p class="label muted">05 / Контроль</p>
+        <h3 class="headline-md" style="margin:12px 0;">Фотопротокол</h3>
+        <p class="body-md text-variant">
+          Стандартизированная серия снимков на каждом контрольном визите:
+          динамика видна объективно, а не по памяти.
+        </p>
+      </article>
+    </div>
+
+    <!-- {{ЗАПОЛНИТЬ: конкретные модели оборудования и бренды элайнеров, если клиника
+         готова их называть. Без этого блок остаётся общим}} -->
+  </section>
+
+  <section class="container section" aria-labelledby="flow-h">
+    <h2 id="flow-h" class="headline-lg" style="margin-bottom:32px;">Путь пациента</h2>
+
+    <ol class="steps">
+      <li class="step">
+        <p class="label muted">Шаг 01</p>
+        <h3 class="headline-md" style="margin:8px 0;">Консультация</h3>
+        <p class="body-md text-variant">Осмотр и разбор того, что вас беспокоит.</p>
+      </li>
+      <li class="step">
+        <p class="label muted">Шаг 02</p>
+        <h3 class="headline-md" style="margin:8px 0;">Диагностика</h3>
+        <p class="body-md text-variant">КЛКТ, фотопротокол, сканирование челюстей.</p>
+      </li>
+      <li class="step">
+        <p class="label muted">Шаг 03</p>
+        <h3 class="headline-md" style="margin:8px 0;">План лечения</h3>
+        <p class="body-md text-variant">Цифровая модель результата, сроки и стоимость.</p>
+      </li>
+      <li class="step">
+        <p class="label muted">Шаг 04</p>
+        <h3 class="headline-md" style="margin:8px 0;">Результат</h3>
+        <p class="body-md text-variant">Контрольные визиты и ретенция после снятия.</p>
+      </li>
+    </ol>
+
+    <p style="margin-top:40px;">
+      <a class="btn btn--primary" href="index.html#booking">Записаться на консультацию</a>
+    </p>
+
+    <p class="disclaimer" style="margin-top:40px;">
+          Имеются противопоказания. Необходима консультация специалиста.
+        </p>
+  </section>
+</main>
+
+<!-- ================= Подвал ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <p class="headline-md" style="color:#fff;">Лаура Магкаева</p>
+        <p class="body-md" style="color:#b6b8ba; margin-top:12px;">
+          Ортодонтия высшей категории. Интеграция биомеханики и эстетики.
+        </p>
+      </div>
+
+      <nav class="footer__links" aria-label="Разделы сайта">
+        <a href="index.html">Главная</a>
+        <a href="about.html">Обо мне</a>
+        <a href="services.html">Услуги</a>
+        <a href="technology.html">Технологии</a>
+        <a href="cases.html">Результаты</a>
+      </nav>
+
+      <nav class="footer__links" aria-label="Документы и контакты">
+        <a href="https://t.me/lauralauralaurala" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="https://www.instagram.com/ortho.laura?hvrq=OW04bmRhc2dzNWEy&amp;utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://wa.me/79150422404" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="tel:+79150422404">Позвонить: +7 915 042-24-04</a>
+        <a href="diplomas.html">Дипломы и сертификаты</a>
+        <a href="privacy.html">Политика конфиденциальности</a>
+      </nav>
+    </div>
+
+    <!-- Обязательные для медицинского сайта реквизиты -->
+    <div class="footer__legal">
+      <p>Имеются противопоказания. Необходима консультация специалиста.</p>
+      <p>
+        Услуги оказываются в {{НАЗВАНИЕ_КЛИНИКИ}}.
+        Лицензия № {{НОМЕР_ЛИЦЕНЗИИ}} от {{ДАТА_ЛИЦЕНЗИИ}}, выдана Росздравнадзором.
+        ИНН {{ИНН}}, ОГРН {{ОГРН}}.
+      </p>
+      <p>© 2026 Лаура Магкаева. Информация на сайте не является публичной офертой.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Мобильное меню: раньше навигация просто скрывалась и была недоступна с телефона
+  (function () {
+    const burger = document.querySelector('.burger');
+    const menu = document.getElementById('mobile-menu');
+    if (!burger || !menu) return;
+
+    burger.addEventListener('click', function () {
+      const open = burger.getAttribute('aria-expanded') === 'true';
+      burger.setAttribute('aria-expanded', String(!open));
+      burger.setAttribute('aria-label', open ? 'Открыть меню' : 'Закрыть меню');
+      menu.hidden = open;
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !menu.hidden) {
+        burger.click();
+        burger.focus();
+      }
+    });
+  })();
+</script>
+</body>
+</html>

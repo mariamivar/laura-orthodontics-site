@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Услуги — элайнеры, брекеты, детская ортодонтия | Лаура Магкаева</title>
+<meta name="description" content="Ортодонтические услуги врача Лауры Магкаевой: лечение на элайнерах и брекет-системах, подготовка к протезированию, детская ортодонтия. Москва.">
+<link rel="canonical" href="https://example.ru/services.html">
+<meta name="theme-color" content="#f8f9fa">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Услуги — элайнеры, брекеты, детская ортодонтия | Лаура Магкаева">
+<meta property="og:description" content="Ортодонтические услуги врача Лауры Магкаевой: лечение на элайнерах и брекет-системах, подготовка к протезированию, детская ортодонтия. Москва.">
+<meta property="og:url" content="https://example.ru/services.html">
+<meta property="og:image" content="https://example.ru/img/og-cover.jpg">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<!-- Шрифты: Manrope вместо Hanken Grotesk — тот не покрывает базовую кириллицу -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&display=swap">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<a class="skip-link" href="#main">К основному содержанию</a>
+
+<!-- ================= Шапка ================= -->
+<header class="header">
+  <div class="container header__inner">
+    <a class="logo" href="index.html">Лаура Магкаева</a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a class="nav__link" href="index.html">Главная</a>
+      <a class="nav__link" href="about.html">Обо мне</a>
+      <a class="nav__link" href="services.html" aria-current="page">Услуги</a>
+      <a class="nav__link" href="technology.html">Технологии</a>
+      <a class="nav__link" href="cases.html">Результаты</a>
+    </nav>
+
+    <div class="header__actions">
+      <a class="btn btn--primary" href="index.html#booking">Записаться</a>
+      <button class="burger" type="button"
+              aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-menu" id="mobile-menu" hidden aria-label="Мобильная навигация">
+      <a class="nav__link" href="index.html">Главная</a>
+      <a class="nav__link" href="about.html">Обо мне</a>
+      <a class="nav__link" href="services.html" aria-current="page">Услуги</a>
+      <a class="nav__link" href="technology.html">Технологии</a>
+      <a class="nav__link" href="cases.html">Результаты</a>
+</nav>
+
+<main id="main">
+  <section class="container section" aria-labelledby="h1">
+    <div class="grid-12" style="align-items:center;">
+      <div class="col-text stack" style="padding-left:0;">
+        <p class="label muted">Клиническая практика</p>
+        <h1 id="h1" class="display-lg" style="--flow:16px;">Что мы лечим</h1>
+        <p class="body-lg text-variant" style="--flow:24px;">
+          Ортодонтическое лечение подбирается под клиническую картину, а не под
+          пожелание «поставить брекеты». На консультации разбираем, какой метод
+          решит именно вашу задачу, и что будет, если не лечить.
+        </p>
+      </div>
+
+      <!-- Технический лейбл поверх снимка — приём из макета «Услуги» -->
+      <figure class="frame col-media media" style="margin:0;">
+        <img src="img/laura-office-bw.jpg" width="1024" height="768"
+             fetchpriority="high" decoding="async"
+             alt="Лаура Магкаева в ортодонтическом кабинете">
+        <figcaption class="media__label">Dr. L. Magkaeva // Clinical Precision</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Услуги -->
+  <section class="container section" aria-labelledby="list-h">
+    <h2 id="list-h" class="visually-hidden">Список услуг</h2>
+
+    <article class="service" id="aligners">
+      <div class="service__head">
+        <p class="label accent">01</p>
+        <h3 class="headline-lg">Элайнеры</h3>
+      </div>
+      <div class="service__body stack">
+        <p class="body-md text-variant">
+          Прозрачные каппы, которые пациент меняет по расписанию. Положение зубов
+          на каждом этапе рассчитывается заранее, поэтому результат виден
+          до начала лечения.
+        </p>
+        <ul class="ticks">
+          <li>Незаметны на работе и в кадре</li>
+          <li>Снимаются на время еды и чистки зубов</li>
+          <li>Меньше визитов в клинику, чем на брекетах</li>
+        </ul>
+        <p class="body-md text-variant">
+          <strong>Ограничение:</strong> результат зависит от дисциплины — каппы нужно
+          носить 20–22 часа в сутки.
+        </p>
+      </div>
+    </article>
+
+    <article class="service" id="braces">
+      <div class="service__head">
+        <p class="label accent">02</p>
+        <h3 class="headline-lg">Брекет-системы</h3>
+      </div>
+      <div class="service__body stack">
+        <p class="body-md text-variant">
+          Самолигирующие металлические и керамические системы. Работают там, где
+          возможностей капп уже недостаточно: выраженные ротации, перемещение
+          корней, сложные скелетные случаи.
+        </p>
+        <ul class="ticks">
+          <li>Не зависят от режима ношения — система работает постоянно</li>
+          <li>Керамика подбирается под цвет эмали</li>
+          <li>Подходят для случаев любой сложности</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="service" id="prosthetics">
+      <div class="service__head">
+        <p class="label accent">03</p>
+        <h3 class="headline-lg">Подготовка к протезированию</h3>
+      </div>
+      <div class="service__body stack">
+        <p class="body-md text-variant">
+          Создание условий для виниров, коронок и имплантатов: раскрытие места,
+          выравнивание окклюзионной плоскости, коррекция положения опорных зубов.
+          Работа ведётся в связке с ортопедом и хирургом.
+        </p>
+        <ul class="ticks">
+          <li>Ортопед получает правильную опору, а не компромисс</li>
+          <li>Меньше препарирования живых тканей</li>
+          <li>Совместное планирование до начала лечения</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="service" id="children">
+      <div class="service__head">
+        <p class="label accent">04</p>
+        <h3 class="headline-lg">Детская ортодонтия</h3>
+      </div>
+      <div class="service__body stack">
+        <p class="body-md text-variant">
+          Съёмные и несъёмные аппараты, которые направляют развитие
+          челюстно-лицевого аппарата вовремя. Часть проблем в детском возрасте
+          решается расширением и коррекцией роста, а не удалением зубов позже.
+        </p>
+        <ul class="ticks">
+          <li>Первый осмотр — с 6–7 лет</li>
+          <li>Коррекция вредных привычек и типа дыхания</li>
+          <li>Подготовка к основному этапу лечения</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <!-- Стоимость -->
+  <section class="container section" aria-labelledby="price-h">
+    <h2 id="price-h" class="headline-lg" style="margin-bottom:16px;">Стоимость</h2>
+    <p class="body-md text-variant" style="margin-bottom:32px;">
+      Точная сумма и график платежей фиксируются в плане лечения после диагностики.
+    </p>
+
+    <!-- {{ЗАПОЛНИТЬ: цены. До заполнения таблицу лучше скрыть, чем показать с плейсхолдерами}} -->
+    <table class="price">
+      <caption class="visually-hidden">Стоимость ортодонтических услуг</caption>
+      <thead>
+        <tr><th scope="col">Услуга</th><th scope="col">Стоимость</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Первичная консультация</td><td>{{ЦЕНА}}</td></tr>
+        <tr><td>Диагностика (КЛКТ, сканирование, фотопротокол)</td><td>{{ЦЕНА}}</td></tr>
+        <tr><td>Лечение на элайнерах</td><td>от {{ЦЕНА}}</td></tr>
+        <tr><td>Лечение на металлических брекетах</td><td>от {{ЦЕНА}}</td></tr>
+        <tr><td>Лечение на керамических брекетах</td><td>от {{ЦЕНА}}</td></tr>
+        <tr><td>Ретенционный аппарат после лечения</td><td>от {{ЦЕНА}}</td></tr>
+      </tbody>
+    </table>
+
+    <p style="margin-top:40px;">
+      <a class="btn btn--technical" href="technology.html">Как проходит диагностика</a>
+    </p>
+
+    <p class="disclaimer" style="margin-top:40px;">
+          Имеются противопоказания. Необходима консультация специалиста.
+        </p>
+  </section>
+
+  <!-- Запись -->
+  <section class="container section" aria-labelledby="cta-h">
+    <div class="cta">
+      <div class="cta__media">
+        <img src="img/consultation.jpg" width="848" height="1264" loading="lazy"
+             alt="Врач в зоне консультации клиники">
+      </div>
+      <div class="cta__body">
+        <h2 id="cta-h" class="headline-lg">Начать лечение</h2>
+        <p class="body-lg text-variant" style="margin:16px 0 28px;">
+          Запишитесь на первичную консультацию — на ней составим индивидуальный план.
+        </p>
+        <a class="btn btn--primary" href="index.html#booking">Забронировать визит</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= Подвал ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <p class="headline-md" style="color:#fff;">Лаура Магкаева</p>
+        <p class="body-md" style="color:#b6b8ba; margin-top:12px;">
+          Ортодонтия высшей категории. Интеграция биомеханики и эстетики.
+        </p>
+      </div>
+
+      <nav class="footer__links" aria-label="Разделы сайта">
+        <a href="index.html">Главная</a>
+        <a href="about.html">Обо мне</a>
+        <a href="services.html">Услуги</a>
+        <a href="technology.html">Технологии</a>
+        <a href="cases.html">Результаты</a>
+      </nav>
+
+      <nav class="footer__links" aria-label="Документы и контакты">
+        <a href="https://t.me/lauralauralaurala" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="https://www.instagram.com/ortho.laura?hvrq=OW04bmRhc2dzNWEy&amp;utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://wa.me/79150422404" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="tel:+79150422404">Позвонить: +7 915 042-24-04</a>
+        <a href="diplomas.html">Дипломы и сертификаты</a>
+        <a href="privacy.html">Политика конфиденциальности</a>
+      </nav>
+    </div>
+
+    <!-- Обязательные для медицинского сайта реквизиты -->
+    <div class="footer__legal">
+      <p>Имеются противопоказания. Необходима консультация специалиста.</p>
+      <p>
+        Услуги оказываются в {{НАЗВАНИЕ_КЛИНИКИ}}.
+        Лицензия № {{НОМЕР_ЛИЦЕНЗИИ}} от {{ДАТА_ЛИЦЕНЗИИ}}, выдана Росздравнадзором.
+        ИНН {{ИНН}}, ОГРН {{ОГРН}}.
+      </p>
+      <p>© 2026 Лаура Магкаева. Информация на сайте не является публичной офертой.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Мобильное меню: раньше навигация просто скрывалась и была недоступна с телефона
+  (function () {
+    const burger = document.querySelector('.burger');
+    const menu = document.getElementById('mobile-menu');
+    if (!burger || !menu) return;
+
+    burger.addEventListener('click', function () {
+      const open = burger.getAttribute('aria-expanded') === 'true';
+      burger.setAttribute('aria-expanded', String(!open));
+      burger.setAttribute('aria-label', open ? 'Открыть меню' : 'Закрыть меню');
+      menu.hidden = open;
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !menu.hidden) {
+        burger.click();
+        burger.focus();
+      }
+    });
+  })();
+</script>
+</body>
+</html>
