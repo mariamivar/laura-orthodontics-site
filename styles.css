@@ -840,3 +840,88 @@ ul, ol { padding: 0; list-style: none; }
 .case-card__photo { position: relative; margin: 0; min-width: 0; }
 .case-card__photo img { display: block; width: 100%; height: auto; }
 .case-card__photo .case-card__tag { top: 12px; left: 12px; }
+
+
+/* ---------- 13. Мягкие визуальные эффекты ---------- */
+:root {
+  --surface: #faf8f4;
+  --surface-dim: #e9e3da;
+  --surface-container-low: #f5f1ea;
+  --surface-container: #eee9e0;
+  --surface-container-high: #e8e1d6;
+  --surface-container-highest: #ddd5ca;
+  --outline-variant: #d5cec3;
+}
+
+.header { background: rgb(250 248 244 / 0.92); }
+
+.nav__link,
+.btn,
+.card,
+.case-card,
+.case-card__visual img,
+.doc a,
+.doc img,
+.service,
+.step,
+.bento__item,
+.frame--corner::after {
+  transition: color 220ms ease, background-color 220ms ease, border-color 220ms ease,
+    box-shadow 260ms ease, transform 260ms cubic-bezier(.2,.7,.2,1), filter 260ms ease;
+}
+
+.card,
+.case-card,
+.doc a,
+.bento__item {
+  box-shadow: 0 1px 2px rgb(35 31 25 / 0.035);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .card:hover,
+  .case-card:hover,
+  .doc a:hover,
+  .bento__item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 32px rgb(35 31 25 / 0.09);
+  }
+
+  .case-card__visual img,
+  .doc img,
+  .card__media img { transition: transform 450ms cubic-bezier(.2,.7,.2,1); }
+
+  .case-card:hover .case-card__visual img,
+  .doc a:hover img,
+  .card--media:hover .card__media img { transform: scale(1.025); }
+
+  .step:hover { transform: translateY(-3px); border-top-color: var(--secondary); }
+  .service:hover { border-top-color: var(--secondary); }
+  .btn--primary:hover { box-shadow: 0 8px 20px rgb(0 66 199 / 0.18); }
+  .frame--corner:hover::after { transform: translate(4px, 4px); }
+}
+
+/* Появление секций по мере прокрутки — работает как progressive enhancement. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .section,
+    .service,
+    .case-card,
+    .doc,
+    .step {
+      animation: section-arrive both ease-out;
+      animation-timeline: view();
+      animation-range: entry 0% entry 32%;
+    }
+
+    @keyframes section-arrive {
+      from { opacity: 0; transform: translateY(22px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card, .case-card, .doc a, .bento__item, .step,
+  .case-card__visual img, .doc img, .card__media img,
+  .service, .frame--corner::after { transition: none !important; }
+}
