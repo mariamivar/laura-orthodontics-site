@@ -782,12 +782,14 @@ ul, ol { padding: 0; list-style: none; }
 .case-card__visual {
   position: relative;
   overflow: hidden;
-  background: #f0f1f2;
+  aspect-ratio: 4 / 5;
+  background: #fff;
 }
 .case-card__visual img {
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: contain;
 }
 .case-card__tag,
 .case-card__index {
@@ -801,7 +803,7 @@ ul, ol { padding: 0; list-style: none; }
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
-.case-card__tag--before { top: 12px; left: 12px; }
+.case-card__tag--before { top: 14%; left: 12px; }
 .case-card__tag--after { top: calc(50% + 12px); left: 12px; }
 .case-card__index { top: 12px; right: 12px; color: #c5c6ca; }
 .case-card__body { padding: clamp(20px, 2.4vw, 30px); }
@@ -836,106 +838,23 @@ ul, ol { padding: 0; list-style: none; }
   .case-card__details > div { grid-template-columns: 1fr; gap: 5px; }
 }
 
-.case-card__visual--pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 2px; background: #fff; }
-.case-card__photo { position: relative; margin: 0; min-width: 0; }
-.case-card__photo img { display: block; width: 100%; height: auto; }
+.case-card__visual--pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  justify-items: center;
+  align-items: center;
+  gap: 2px;
+}
+.case-card__photo {
+  position: relative;
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  aspect-ratio: 1;
+  margin: 0;
+  min-width: 0;
+  min-height: 0;
+}
+.case-card__photo img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .case-card__photo .case-card__tag { top: 12px; left: 12px; }
-
-
-/* ---------- 13. Мягкие визуальные эффекты ---------- */
-:root {
-  --surface: #faf8f4;
-  --surface-dim: #e9e3da;
-  --surface-container-low: #f5f1ea;
-  --surface-container: #eee9e0;
-  --surface-container-high: #e8e1d6;
-  --surface-container-highest: #ddd5ca;
-  --outline-variant: #d5cec3;
-}
-
-.header { background: rgb(250 248 244 / 0.92); }
-
-.nav__link,
-.btn,
-.card,
-.case-card,
-.case-card__visual img,
-.doc a,
-.doc img,
-.service,
-.step,
-.bento__item,
-.frame--corner::after {
-  transition: color 220ms ease, background-color 220ms ease, border-color 220ms ease,
-    box-shadow 260ms ease, transform 260ms cubic-bezier(.2,.7,.2,1), filter 260ms ease;
-}
-
-.card,
-.case-card,
-.doc a,
-.bento__item {
-  box-shadow: 0 1px 2px rgb(35 31 25 / 0.035);
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .card:hover,
-  .case-card:hover,
-  .doc a:hover,
-  .bento__item:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 14px 32px rgb(35 31 25 / 0.09);
-  }
-
-  .case-card__visual img,
-  .doc img,
-  .card__media img { transition: transform 450ms cubic-bezier(.2,.7,.2,1); }
-
-  .case-card:hover .case-card__visual img,
-  .doc a:hover img,
-  .card--media:hover .card__media img { transform: scale(1.025); }
-
-  .step:hover { transform: translateY(-3px); border-top-color: var(--secondary); }
-  .service:hover { border-top-color: var(--secondary); }
-  .btn--primary:hover { box-shadow: 0 8px 20px rgb(0 66 199 / 0.18); }
-  .frame--corner:hover::after { transform: translate(4px, 4px); }
-}
-
-/* Появление секций по мере прокрутки — работает как progressive enhancement. */
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    .section,
-    .service,
-    .case-card,
-    .doc,
-    .step {
-      animation: section-arrive both ease-out;
-      animation-timeline: view();
-      animation-range: entry 0% entry 32%;
-    }
-
-    @keyframes section-arrive {
-      from { opacity: 0; transform: translateY(22px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .card, .case-card, .doc a, .bento__item, .step,
-  .case-card__visual img, .doc img, .card__media img,
-  .service, .frame--corner::after { transition: none !important; }
-}
-
-
-/* Fix scroll-driven animation duration: the scroll timeline supplies progress. */
-@supports (animation-timeline: view()) and (animation-duration: auto) {
-  @media (prefers-reduced-motion: no-preference) {
-    .section,
-    .service,
-    .case-card,
-    .doc,
-    .step {
-      animation-duration: auto;
-    }
-  }
-}
