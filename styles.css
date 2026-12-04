@@ -925,3 +925,17 @@ ul, ol { padding: 0; list-style: none; }
   .case-card__visual img, .doc img, .card__media img,
   .service, .frame--corner::after { transition: none !important; }
 }
+
+
+/* Fix scroll-driven animation duration: the scroll timeline supplies progress. */
+@supports (animation-timeline: view()) and (animation-duration: auto) {
+  @media (prefers-reduced-motion: no-preference) {
+    .section,
+    .service,
+    .case-card,
+    .doc,
+    .step {
+      animation-duration: auto;
+    }
+  }
+}
