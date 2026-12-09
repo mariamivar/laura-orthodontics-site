@@ -441,6 +441,39 @@ ul, ol { padding: 0; list-style: none; }
 @media (min-width: 1000px) { .steps { grid-template-columns: repeat(4, 1fr); } }
 .step { border-top: 1px solid var(--primary); padding-top: 16px; }
 
+.faq-list { border-top: 1px solid var(--outline-variant); }
+.faq-item { border-bottom: 1px solid var(--outline-variant); }
+.faq-item summary {
+  position: relative;
+  padding: 20px 48px 20px 0;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-size: var(--size-body-lg);
+  font-weight: 600;
+  line-height: 1.4;
+  list-style: none;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: "+";
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  transform: translateY(-50%);
+  color: var(--secondary);
+  font-family: var(--font-body);
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1;
+}
+.faq-item[open] summary::after { content: "−"; }
+.faq-item p {
+  max-width: 72ch;
+  padding: 0 48px 22px 0;
+  color: var(--on-surface-variant);
+  line-height: 1.65;
+}
+
 .cta {
   display: grid;
   grid-template-columns: 1fr;
