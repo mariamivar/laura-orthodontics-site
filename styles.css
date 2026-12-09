@@ -438,10 +438,18 @@ ul, ol { padding: 0; list-style: none; }
 }
 @media (min-width: 700px) { .cards { grid-template-columns: 1fr 1fr; } }
 .cards > .card { border: 0; }
-.cards > .card > .card__title {
-  border-left: 3px solid var(--secondary-bright);
+.directions-heading {
+  font-size: clamp(1.875rem, 1.55rem + 1.5vw, 2.5rem);
+}
+.directions-section .direction-number {
+  margin: 0 0 8px;
   color: var(--secondary);
-  padding-left: 14px;
+}
+.directions-section .card__title {
+  color: var(--on-surface);
+  font-size: clamp(1.25rem, 1.08rem + 0.6vw, 1.5rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
   text-wrap: balance;
 }
 
