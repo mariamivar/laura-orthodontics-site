@@ -43,6 +43,7 @@
   --font-mono: "JetBrains Mono", "SF Mono", Consolas, monospace;
 
   --size-display-lg: clamp(2.25rem, 1.15rem + 5.2vw, 5rem);      /* 36 → 80 */
+  --size-display-compact: clamp(1.5rem, 0.77rem + 3.47vw, 3.33rem); /* примерно 2/3 от display-lg */
   --size-headline-lg: clamp(1.75rem, 1.32rem + 2.1vw, 3rem);     /* 28 → 48 */
   --size-headline-md: clamp(1.375rem, 1.16rem + 1vw, 2rem);      /* 22 → 32 */
   --size-body-lg: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);        /* 16 → 18 */
@@ -115,9 +116,10 @@ ul, ol { padding: 0; list-style: none; }
   text-wrap: balance;
 }
 
-/* Уменьшенный заголовок первого экрана главной страницы */
-#hero-h.display-lg {
-  font-size: clamp(1.5rem, 0.77rem + 3.47vw, 3.33rem);
+/* Компактный масштаб главного заголовка на ключевых страницах */
+#hero-h.display-lg,
+#about-h.display-lg {
+  font-size: var(--size-display-compact);
 }
 
 .headline-lg {
@@ -386,11 +388,11 @@ ul, ol { padding: 0; list-style: none; }
 }
 .quote__mark {
   position: absolute;
-  top: -14px; left: -8px;
+  top: 8px; left: 8px;
   background: var(--surface);
-  padding-inline: 8px;
+  padding-inline: 4px;
   font-family: var(--font-display);
-  font-size: 2.5rem;
+  font-size: 1.25rem;
   line-height: 1;
   color: var(--outline-variant);
 }
