@@ -812,6 +812,194 @@ ul, ol { padding: 0; list-style: none; }
 .form__status--error { border-left-color: var(--error); color: var(--error); }
 .form__status[hidden] { display: none; }
 
+/* ---------- Блок записи на странице услуг ---------- */
+.feedback-band {
+  margin-block: var(--section-gap);
+  padding: clamp(40px, 7vw, 96px) var(--page-margin);
+  background: #193f3f;
+  color: #f7f8f5;
+}
+
+.feedback-layout {
+  width: min(100%, var(--container-max));
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: clamp(36px, 7vw, 96px);
+}
+
+.feedback-copy { max-width: 650px; }
+
+.feedback-kicker {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 0 0 26px;
+  color: #b6d2c8;
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.feedback-kicker span {
+  width: 48px;
+  height: 2px;
+  flex: 0 0 auto;
+  background: currentColor;
+}
+
+.feedback-copy h2 {
+  max-width: 11ch;
+  margin: 0;
+  color: #f7f8f5;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.75rem, 5.2vw, 5rem);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 0.98;
+}
+
+.feedback-lead {
+  max-width: 39ch;
+  margin: 18px 0 0;
+  color: #c8d6d2;
+  font-size: clamp(1.0625rem, 1.8vw, 1.5rem);
+  line-height: 1.65;
+}
+
+.feedback-contacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: clamp(30px, 4vw, 56px);
+}
+
+.feedback-contacts a {
+  display: inline-flex;
+  min-height: 56px;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  border: 1px solid rgb(255 255 255 / 28%);
+  border-radius: 999px;
+  color: #f7f8f5;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.feedback-contacts a:hover {
+  border-color: #fff;
+  background: #fff;
+  color: #193f3f;
+}
+
+.feedback-contacts a:focus-visible,
+.feedback-submit:focus-visible {
+  outline: 3px solid #b6d2c8;
+  outline-offset: 3px;
+}
+
+.feedback-card {
+  width: 100%;
+  max-width: 560px;
+  justify-self: end;
+  padding: clamp(28px, 4.2vw, 56px);
+  border-radius: clamp(26px, 3.2vw, 40px);
+  background: #fff;
+  color: #193f3f;
+}
+
+.feedback-card h3 {
+  margin: 0;
+  color: #193f3f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+}
+
+.feedback-card__intro {
+  margin: 14px 0 28px;
+  color: #657d79;
+  font-size: clamp(1rem, 1.6vw, 1.25rem);
+  line-height: 1.55;
+}
+
+.feedback-form { max-width: none; gap: 22px; }
+.feedback-form .field { gap: 8px; }
+
+.feedback-form .field label {
+  color: #607976;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.feedback-form .field input,
+.feedback-form .field textarea {
+  min-height: 62px;
+  padding: 14px 18px;
+  border-color: #d7e1dc;
+  border-radius: 18px;
+  background: #fbfcfb;
+  color: #193f3f;
+  font-size: 1.125rem;
+}
+
+.feedback-form .field textarea { min-height: 120px; }
+.feedback-form .field input:focus-visible,
+.feedback-form .field textarea:focus-visible { border-color: #245c57; }
+
+.feedback-consent { grid-template-columns: 20px 1fr; gap: 12px; }
+.feedback-consent input { accent-color: #21514d; }
+.feedback-consent label { color: #71817e; font-size: 0.875rem; }
+.feedback-consent a { color: #245c57; }
+
+.feedback-submit {
+  width: 100%;
+  min-height: 72px;
+  border: 0;
+  border-radius: 999px;
+  background: #21514d;
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.feedback-submit:hover { background: #173c39; }
+
+@media (max-width: 860px) {
+  .feedback-layout { grid-template-columns: 1fr; gap: 36px; }
+  .feedback-card { max-width: 620px; justify-self: start; }
+  .feedback-copy h2 { max-width: 14ch; }
+}
+
+@media (max-width: 520px) {
+  .feedback-band { padding: 44px 20px; }
+  .feedback-kicker { margin-bottom: 20px; font-size: 0.75rem; }
+  .feedback-copy h2 { font-size: clamp(2.5rem, 12vw, 3.75rem); }
+  .feedback-lead { font-size: 1.0625rem; }
+  .feedback-contacts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .feedback-contacts a { min-height: 52px; padding-inline: 14px; }
+  .feedback-card { padding: 26px 22px; border-radius: 28px; }
+  .feedback-card h3 { font-size: 2.125rem; }
+  .feedback-form { gap: 18px; }
+  .feedback-form .field input,
+  .feedback-form .field textarea { font-size: 1rem; }
+}
+
 /* ---------- 12. Печать ---------- */
 @media print {
   .header, .mobile-menu, .burger, .btn { display: none !important; }

@@ -206,21 +206,54 @@
   </section>
 
   <!-- Запись -->
-  <section class="container section" aria-labelledby="cta-h">
-    <div class="cta">
-      <div class="cta__media">
-        <img src="img/laura-portrait-03-900.jpg"
-             srcset="img/laura-portrait-03-600.jpg 600w, img/laura-portrait-03-900.jpg 900w"
-             sizes="(min-width: 768px) 50vw, 100vw"
-             width="900" height="1200" loading="lazy" decoding="async"
-             alt="Лаура Магкаева в белом жакете, портрет">
-      </div>
-      <div class="cta__body">
-        <h2 id="cta-h" class="headline-lg">Начать лечение</h2>
-        <p class="body-lg text-variant" style="margin:16px 0 28px;">
-          Запишитесь на первичную консультацию — на ней составим индивидуальный план.
+  <section class="feedback-band" aria-labelledby="feedback-title">
+    <div class="feedback-layout">
+      <div class="feedback-copy">
+        <p class="feedback-kicker"><span aria-hidden="true"></span>Первый шаг</p>
+        <h2 id="feedback-title">Давайте позаботимся о вашей улыбке</h2>
+        <p class="feedback-lead">
+          Оставьте контакты, чтобы клиника могла связаться с вами и подобрать удобное время.
         </p>
-        <a class="btn btn--primary" href="index.html#booking">Забронировать визит</a>
+        <div class="feedback-contacts" aria-label="Связаться напрямую">
+          <a href="https://wa.me/79150422404" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href="https://t.me/lauralauralaurala" target="_blank" rel="noopener noreferrer">Telegram</a>
+        </div>
+      </div>
+
+      <div class="feedback-card">
+        <h3>Записаться на приём</h3>
+        <p class="feedback-card__intro">Заполните форму — администратор свяжется с вами.</p>
+
+        <form class="form feedback-form" id="services-booking-form" novalidate>
+          <div class="field">
+            <label for="services-f-name">Ваше имя</label>
+            <input id="services-f-name" name="name" type="text" autocomplete="name"
+                   placeholder="Как к вам обращаться" required>
+          </div>
+
+          <div class="field">
+            <label for="services-f-phone">Номер телефона</label>
+            <input id="services-f-phone" name="phone" type="tel" inputmode="tel"
+                   autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+          </div>
+
+          <div class="field">
+            <label for="services-f-comment">Комментарий (необязательно)</label>
+            <textarea id="services-f-comment" name="comment" rows="3"
+                      placeholder="Удобное время или вопрос"></textarea>
+          </div>
+
+          <div class="checkbox feedback-consent">
+            <input id="services-f-consent" name="consent" type="checkbox" required>
+            <label for="services-f-consent">
+              Нажимая кнопку, вы соглашаетесь на обработку персональных данных согласно
+              <a href="privacy.html">политике конфиденциальности клиники</a>.
+            </label>
+          </div>
+
+          <button class="btn feedback-submit" type="submit">Отправить заявку ↗</button>
+          <p class="form__status" id="services-booking-status" role="status" aria-live="polite" hidden></p>
+        </form>
       </div>
     </div>
   </section>
@@ -267,6 +300,23 @@
     </div>
   </div>
 </footer>
+
+<script>
+  // Пока обработчик заявок не подключён, показываем это честно и предлагаем написать напрямую.
+  (function () {
+    const form = document.getElementById('services-booking-form');
+    const status = document.getElementById('services-booking-status');
+    if (!form || !status) return;
+
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      if (!form.reportValidity()) return;
+      status.textContent = 'Форма пока не подключена. Напишите, пожалуйста, в WhatsApp или Telegram.';
+      status.hidden = false;
+      status.className = 'form__status form__status--warn';
+    });
+  })();
+</script>
 
 <script>
   // Мобильное меню: раньше навигация просто скрывалась и была недоступна с телефона
