@@ -1234,3 +1234,117 @@ ul, ol { padding: 0; list-style: none; }
 }
 .case-card__photo img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .case-card__photo .case-card__tag { top: 12px; left: 12px; }
+
+
+/* Интерактивное сравнение снимков до и после лечения */
+.case-compare {
+  --case-position: 50%;
+  position: relative;
+  overflow: hidden;
+  background: #e7e8e9;
+  cursor: ew-resize;
+  isolation: isolate;
+}
+.case-compare > .case-compare__image {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.case-compare--stacked > .case-compare__image {
+  height: 200%;
+  object-fit: fill;
+}
+.case-compare--stacked > .case-compare__image--after {
+  top: -100%;
+}
+.case-compare > .case-compare__image--after {
+  clip-path: inset(0 0 0 var(--case-position));
+}
+.case-compare .case-card__tag--before {
+  top: 12px;
+  left: 12px;
+}
+.case-compare .case-card__tag--after {
+  top: 12px;
+  right: 12px;
+  left: auto;
+}
+.case-compare__divider {
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  bottom: 0;
+  left: var(--case-position);
+  width: 2px;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgb(25 28 29 / 0.12);
+  pointer-events: none;
+}
+.case-compare__handle {
+  position: absolute;
+  z-index: 4;
+  top: 50%;
+  left: var(--case-position);
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  transform: translate(-50%, -50%);
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: var(--secondary);
+  box-shadow: 0 2px 12px rgb(0 0 0 / 0.22);
+  pointer-events: none;
+}
+.case-compare__handle::before {
+  content: '‹ ›';
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.15em;
+  transform: translateX(-1px);
+}
+.case-compare__range {
+  position: absolute;
+  z-index: 5;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  appearance: none;
+  background: transparent;
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+.case-compare__range::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+}
+.case-compare__range::-moz-range-track {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+}
+.case-compare__range::-webkit-slider-thumb {
+  width: 32px;
+  height: 32px;
+  appearance: none;
+  background: transparent;
+}
+.case-compare__range::-moz-range-thumb {
+  width: 32px;
+  height: 32px;
+  border: 0;
+  background: transparent;
+}
+.case-compare__range:focus-visible {
+  outline: 3px solid var(--secondary-bright);
+  outline-offset: -5px;
+}
