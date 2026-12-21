@@ -25,7 +25,7 @@
 <link rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&display=swap">
 
-<link rel="stylesheet" href="styles.css?v=20261209-directions-compact">
+<link rel="stylesheet" href="styles.css?v=20261221-yandex-booking">
 
 <!-- Микроразметка: врач + организация. Даёт расширенный сниппет в поиске -->
 <script type="application/ld+json">
@@ -236,61 +236,43 @@
   </section>
 
   <!-- Запись -->
-  <section class="container section" id="booking" aria-labelledby="cta-h">
-    <div class="cta">
-      <div class="cta__media">
-        <img src="img/clinic.jpg" width="1024" height="768" loading="lazy"
-             alt="Комплект прозрачных элайнеров на стерильном лотке">
+  <section class="section cta-section" id="booking" aria-labelledby="cta-h">
+    <div class="container cta">
+      <div class="cta__copy">
+        <p class="cta__eyebrow label">Первый шаг</p>
+        <h2 id="cta-h" class="cta__title">Давайте позаботимся о вашей улыбке</h2>
+        <p class="cta__lead">
+          Оставьте контакты, чтобы клиника могла связаться с вами и подобрать удобное время.
+        </p>
+
+        <div class="cta__contacts" aria-label="Связаться напрямую">
+          <a class="cta__contact" href="https://wa.me/79150422404" target="_blank" rel="noopener noreferrer">
+            WhatsApp
+          </a>
+          <a class="cta__contact" href="https://t.me/lauralauralaurala" target="_blank" rel="noopener noreferrer">
+            Telegram
+          </a>
+        </div>
       </div>
-      <div class="cta__body">
-        <h2 id="cta-h" class="headline-lg">Начать лечение</h2>
-        <p class="body-lg text-variant" style="margin:16px 0 28px;">
-          Запишитесь на первичную консультацию — на ней составим индивидуальный план.
-        </p>
 
-        <!-- Форма записи.
-             Пока FORM_ENDPOINT в скрипте ниже пустой, отправка не уходит никуда
-             и пользователь видит об этом честное сообщение. Впишите туда адрес
-             обработчика (CRM, форма клиники, сервис вроде Formspree) — и форма заработает. -->
-        <form class="form" id="booking-form" novalidate>
-          <div class="field">
-            <label for="f-name">Имя</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required>
-          </div>
+      <div class="cta__form">
+        <h3 class="cta__form-title">Записаться на приём</h3>
+        <p class="cta__form-intro">Заполните форму — администратор свяжется с вами.</p>
 
-          <div class="field">
-            <label for="f-phone">Телефон</label>
-            <input id="f-phone" name="phone" type="tel" inputmode="tel"
-                   autocomplete="tel" placeholder="+7 999 000-00-00" required>
-          </div>
+        <script defer src="https://forms.yandex.ru/_static/embed.js"></script>
+        <iframe
+          class="cta__embed"
+          src="https://forms.yandex.ru/u/6b26dec3b9e5ca5f3db22018?iframe=1"
+          title="Форма записи на приём"
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+          width="650"
+          height="720"
+          frameborder="0"></iframe>
 
-          <div class="field">
-            <label for="f-comment">Что вас беспокоит <span class="muted">— необязательно</span></label>
-            <textarea id="f-comment" name="comment" rows="3"></textarea>
-          </div>
-
-          <!-- Согласие обязательно: без него собирать телефон нельзя (152-ФЗ) -->
-          <div class="checkbox">
-            <input id="f-consent" name="consent" type="checkbox" required>
-            <label for="f-consent">
-              Согласен(на) на обработку персональных данных в соответствии с
-              <a href="privacy.html">политикой конфиденциальности</a>
-            </label>
-          </div>
-
-          <button class="btn btn--primary" type="submit">Отправить заявку</button>
-          <p class="form__status" id="booking-status" role="status" aria-live="polite" hidden></p>
-        </form>
-
-        <p class="body-md text-variant" style="margin-top:24px;">
-          Свяжитесь удобным способом:
-          <a class="link" href="https://www.instagram.com/ortho.laura?hvrq=OW04bmRhc2dzNWEy&amp;utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram</a> ·
-          <a class="link" href="https://wa.me/79150422404" target="_blank" rel="noopener noreferrer">WhatsApp</a> ·
-          <a class="link" href="https://t.me/lauralauralaurala" target="_blank" rel="noopener noreferrer">Telegram</a>
-        </p>
-
-        <p class="disclaimer" style="margin-top:28px;">
-          Имеются противопоказания. Необходима консультация специалиста.
+        <p class="cta__privacy">
+          Нажимая кнопку, вы соглашаетесь на обработку персональных данных согласно
+          <a href="privacy.html">политике конфиденциальности клиники</a>.
         </p>
       </div>
     </div>
@@ -337,56 +319,6 @@
     </div>
   </div>
 </footer>
-
-<script>
-  // Обработка формы записи.
-  // FORM_ENDPOINT пустой — значит обработчик ещё не подключён: форма не делает вид,
-  // что заявка ушла, а честно сообщает об этом. Впишите сюда адрес приёмника
-  // (CRM, форма клиники, сервис вроде Formspree) — и отправка заработает.
-  (function () {
-    const FORM_ENDPOINT = '';
-
-    const form = document.getElementById('booking-form');
-    const status = document.getElementById('booking-status');
-    if (!form || !status) return;
-
-    function show(text, kind) {
-      status.textContent = text;
-      status.hidden = false;
-      status.className = 'form__status form__status--' + kind;
-    }
-
-    form.addEventListener('submit', async function (e) {
-      e.preventDefault();
-
-      if (!form.reportValidity()) return;
-
-      if (!FORM_ENDPOINT) {
-        show('Форма ещё не подключена к обработчику. Свяжитесь, пожалуйста, через WhatsApp или Instagram.', 'warn');
-        return;
-      }
-
-      const button = form.querySelector('button[type="submit"]');
-      button.disabled = true;
-      show('Отправляем…', 'info');
-
-      try {
-        const res = await fetch(FORM_ENDPOINT, {
-          method: 'POST',
-          headers: { 'Accept': 'application/json' },
-          body: new FormData(form)
-        });
-        if (!res.ok) throw new Error(res.status);
-        form.reset();
-        show('Заявка отправлена. Мы свяжемся с вами в ближайшее время.', 'ok');
-      } catch (err) {
-        show('Не удалось отправить заявку. Попробуйте ещё раз или свяжитесь через WhatsApp или Instagram.', 'error');
-      } finally {
-        button.disabled = false;
-      }
-    });
-  })();
-</script>
 
 <script>
   // Мобильное меню: раньше навигация просто скрывалась и была недоступна с телефона
