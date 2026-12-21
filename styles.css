@@ -10,8 +10,7 @@
   --surface: #f8f9fa;
   --surface-dim: #d9dadb;
   --surface-container-lowest: #fff;
-  --surface-container-low: #f3f4f5;
-/* Keep the “After” tag clear of the case number. */.case-compare .case-card__tag--after { top: auto !important; right: 12px !important; bottom: 12px !important; left: auto !important; }
+  --surface-container-low: #f3f4f5; 
 
   --surface-container: #edeeef;
   --surface-container-high: #e7e8e9;
