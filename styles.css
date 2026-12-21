@@ -1359,3 +1359,6 @@ ul, ol { padding: 0; list-style: none; }
 /* Единая высота окон сравнения в карточках результатов. */
 
 
+
+/* Align comparison labels on one horizontal line */
+.case-compare .case-card__tag--after { top: 12px; bottom: auto; }
