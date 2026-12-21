@@ -1357,5 +1357,5 @@ ul, ol { padding: 0; list-style: none; }
 
 
 /* Единая высота окон сравнения в карточках результатов. */
-.case-compare { aspect-ratio: 4 / 5 !important; }
-.case-compare--stacked > .case-compare__image { object-fit: cover; }
+
+
