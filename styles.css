@@ -11,6 +11,8 @@
   --surface-dim: #d9dadb;
   --surface-container-lowest: #fff;
   --surface-container-low: #f3f4f5;
+/* Keep the “After” tag clear of the case number. */.case-compare .case-card__tag--after { top: auto !important; right: 12px !important; bottom: 12px !important; left: auto !important; }
+
   --surface-container: #edeeef;
   --surface-container-high: #e7e8e9;
   --surface-container-highest: #e1e3e4;
@@ -1348,3 +1350,6 @@ ul, ol { padding: 0; list-style: none; }
   outline: 3px solid var(--secondary-bright);
   outline-offset: -5px;
 }
+
+/* Keep the “After” tag clear of the case number. */
+.case-compare .case-card__tag--after { top: auto; right: 12px; bottom: 12px; left: auto; }
