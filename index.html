@@ -25,7 +25,7 @@
 <link rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&display=swap">
 
-<link rel="stylesheet" href="styles.css?v=20261221-yandex-booking">
+<link rel="stylesheet" href="styles.css?v=20261221-booking-card">
 
 <!-- Микроразметка: врач + организация. Даёт расширенный сниппет в поиске -->
 <script type="application/ld+json">
@@ -238,42 +238,46 @@
   <!-- Запись -->
   <section class="section cta-section" id="booking" aria-labelledby="cta-h">
     <div class="container cta">
-      <div class="cta__copy">
-        <p class="cta__eyebrow label">Первый шаг</p>
-        <h2 id="cta-h" class="cta__title">Давайте позаботимся о вашей улыбке</h2>
-        <p class="cta__lead">
-          Оставьте контакты, чтобы клиника могла связаться с вами и подобрать удобное время.
-        </p>
+      <img class="cta__image" src="img/aligners-tray.jpg" width="1408" height="768" loading="lazy"
+           alt="Прозрачные элайнеры на стоматологическом лотке">
+      <div class="cta__content">
+        <div class="cta__copy">
+          <p class="cta__eyebrow label">Первый шаг</p>
+          <h2 id="cta-h" class="cta__title">Давайте позаботимся о вашей улыбке</h2>
+          <p class="cta__lead">
+            Оставьте контакты, чтобы клиника могла связаться с вами и подобрать удобное время.
+          </p>
 
-        <div class="cta__contacts" aria-label="Связаться напрямую">
-          <a class="cta__contact" href="https://wa.me/79150422404" target="_blank" rel="noopener noreferrer">
-            WhatsApp
-          </a>
-          <a class="cta__contact" href="https://t.me/lauralauralaurala" target="_blank" rel="noopener noreferrer">
-            Telegram
-          </a>
+          <div class="cta__contacts" aria-label="Связаться напрямую">
+            <a class="cta__contact" href="https://wa.me/79150422404" target="_blank" rel="noopener noreferrer">
+              WhatsApp
+            </a>
+            <a class="cta__contact" href="https://t.me/lauralauralaurala" target="_blank" rel="noopener noreferrer">
+              Telegram
+            </a>
+          </div>
         </div>
-      </div>
 
-      <div class="cta__form">
-        <h3 class="cta__form-title">Записаться на приём</h3>
-        <p class="cta__form-intro">Заполните форму — администратор свяжется с вами.</p>
+        <div class="cta__form">
+          <h3 class="cta__form-title">Записаться на приём</h3>
+          <p class="cta__form-intro">Заполните форму — администратор свяжется с вами.</p>
 
-        <script defer src="https://forms.yandex.ru/_static/embed.js"></script>
-        <iframe
-          class="cta__embed"
-          src="https://forms.yandex.ru/u/6b26dec3b9e5ca5f3db22018?iframe=1"
-          title="Форма записи на приём"
-          loading="lazy"
-          referrerpolicy="strict-origin-when-cross-origin"
-          width="650"
-          height="720"
-          frameborder="0"></iframe>
+          <script defer src="https://forms.yandex.ru/_static/embed.js"></script>
+          <iframe
+            class="cta__embed"
+            src="https://forms.yandex.ru/u/6b26dec3b9e5ca5f3db22018?iframe=1"
+            title="Форма записи на приём"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            width="650"
+            height="720"
+            frameborder="0"></iframe>
 
-        <p class="cta__privacy">
-          Нажимая кнопку, вы соглашаетесь на обработку персональных данных согласно
-          <a href="privacy.html">политике конфиденциальности клиники</a>.
-        </p>
+          <p class="cta__privacy">
+            Нажимая кнопку, вы соглашаетесь на обработку персональных данных согласно
+            <a href="privacy.html">политике конфиденциальности клиники</a>.
+          </p>
+        </div>
       </div>
     </div>
   </section>
