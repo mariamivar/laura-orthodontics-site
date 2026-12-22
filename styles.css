@@ -1383,3 +1383,77 @@ ul, ol { padding: 0; list-style: none; }
   transform: scale(0.97);
   transform-origin: center center;
 }
+
+/* Адрес клиники и карта в блоке «Контакты» */
+.contact-location {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(300px, 0.95fr);
+  gap: clamp(24px, 4vw, 48px);
+  align-items: stretch;
+  margin-top: clamp(40px, 5vw, 64px);
+  padding-top: clamp(28px, 3.5vw, 40px);
+  border-top: 1px solid var(--outline-variant);
+}
+
+.contact-location__details > .headline-md {
+  margin-top: 12px;
+}
+
+.contact-location__details > .body-md {
+  margin-top: 8px;
+}
+
+.contact-route {
+  display: grid;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.contact-route p {
+  max-width: 62ch;
+  color: var(--on-surface-variant);
+  line-height: 1.6;
+}
+
+.contact-route strong {
+  color: var(--on-surface);
+  font-weight: 600;
+}
+
+.contact-route a {
+  color: var(--secondary);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.contact-map-link {
+  margin-top: 24px;
+}
+
+.contact-location__map {
+  min-height: 380px;
+  overflow: hidden;
+  border: 1px solid var(--outline-variant);
+  background: var(--surface-container-low);
+}
+
+.contact-location__map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 380px;
+  border: 0;
+}
+
+@media (max-width: 767px) {
+  .contact-location {
+    grid-template-columns: 1fr;
+    margin-top: 36px;
+    padding-top: 28px;
+  }
+
+  .contact-location__map,
+  .contact-location__map iframe {
+    min-height: 300px;
+  }
+}
