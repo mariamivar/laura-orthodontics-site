@@ -1370,3 +1370,10 @@ ul, ol { padding: 0; list-style: none; }
   bottom: auto;
   height: 106%;
 }
+
+
+/* Чуть увеличить левый портрет в последнем кейсе, сохранив центр лица. */
+.case-compare--case08 > .case-compare__image--before {
+  transform: scale(1.05);
+  transform-origin: center center;
+}
