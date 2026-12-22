@@ -679,6 +679,7 @@ ul, ol { padding: 0; list-style: none; }
 }
 .footer a:hover { color: #fff; border-bottom-color: var(--secondary-fixed-dim); }
 .footer__links { display: grid; gap: 12px; justify-items: start; }
+.footer__links .nav__link { text-transform: none; }
 
 .platform-note { display:block; margin:0; max-width:860px; padding-left:12px; border-left:2px solid #5b7cfa; color:#b6b8ba; font-size:0.75rem; line-height:1.55; } .footer__legal {
   margin-top: 40px;
