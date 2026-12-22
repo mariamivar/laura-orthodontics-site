@@ -1362,3 +1362,11 @@ ul, ol { padding: 0; list-style: none; }
 
 /* Align comparison labels on one horizontal line */
 .case-compare .case-card__tag--after { top: 12px; bottom: auto; }
+
+
+/* Поднять правую половину портрета в последнем кейсе для совпадения уровня глаз. */
+.case-compare--case08 > .case-compare__image--after {
+  top: -6%;
+  bottom: auto;
+  height: 106%;
+}
