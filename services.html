@@ -203,54 +203,37 @@
   </section>
 
   <!-- Запись -->
-  <section class="feedback-band" aria-labelledby="feedback-title">
-    <div class="feedback-layout">
-      <div class="feedback-copy">
-        <p class="feedback-kicker"><span aria-hidden="true"></span>Первый шаг</p>
-        <h2 id="feedback-title">Давайте позаботимся о вашей улыбке</h2>
-        <p class="feedback-lead">
-          Оставьте контакты, чтобы клиника могла связаться с вами и подобрать удобное время.
-        </p>
-        <div class="feedback-contacts" aria-label="Связаться напрямую">
-          <a href="https://wa.me/79150422404" target="_blank" rel="noopener noreferrer">WhatsApp<sup aria-hidden="true">*</sup></a>
-          <a href="https://t.me/lauralauralaurala" target="_blank" rel="noopener noreferrer">Telegram<sup aria-hidden="true">*</sup></a>
+  <section class="section cta-section" id="booking" aria-labelledby="cta-h">
+    <div class="container cta">
+      <img class="cta__image" src="img/aligners-tray.jpg" width="1408" height="768" loading="lazy"
+           alt="Прозрачные элайнеры на стоматологическом лотке">
+      <div class="cta__content">
+        <div class="cta__copy">
+          <p class="cta__eyebrow label">Первый шаг</p>
+          <h2 id="cta-h" class="cta__title">Давайте позаботимся о вашей улыбке</h2>
+          <p class="cta__lead">
+            Запишитесь на первичную консультацию — на ней составим индивидуальный план лечения.
+          </p>
+
         </div>
-      </div>
 
-      <div class="feedback-card">
-        <h3>Записаться на приём</h3>
-        <p class="feedback-card__intro">Заполните форму — администратор свяжется с вами.</p>
+        <div class="cta__form">
+          <script defer src="https://forms.yandex.ru/_static/embed.js"></script>
+          <iframe
+            class="cta__embed"
+            src="https://forms.yandex.ru/u/6b26dec3b9e5ca5f3db22018?iframe=1"
+            title="Форма записи на приём"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            width="650"
+            height="720"
+            frameborder="0"></iframe>
 
-        <form class="form feedback-form" id="services-booking-form" novalidate>
-          <div class="field">
-            <label for="services-f-name">Ваше имя</label>
-            <input id="services-f-name" name="name" type="text" autocomplete="name"
-                   placeholder="Как к вам обращаться" required>
-          </div>
-
-          <div class="field">
-            <label for="services-f-phone">Номер телефона</label>
-            <input id="services-f-phone" name="phone" type="tel" inputmode="tel"
-                   autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
-          </div>
-
-          <div class="field">
-            <label for="services-f-comment">Комментарий (необязательно)</label>
-            <textarea id="services-f-comment" name="comment" rows="3"
-                      placeholder="Удобное время или вопрос"></textarea>
-          </div>
-
-          <div class="checkbox feedback-consent">
-            <input id="services-f-consent" name="consent" type="checkbox" required>
-            <label for="services-f-consent">
-              Нажимая кнопку, вы соглашаетесь на обработку персональных данных согласно
-              <a href="privacy.html">политике конфиденциальности клиники</a>.
-            </label>
-          </div>
-
-          <button class="btn feedback-submit" type="submit">Отправить заявку ↗</button>
-          <p class="form__status" id="services-booking-status" role="status" aria-live="polite" hidden></p>
-        </form>
+          <p class="cta__privacy">
+            Нажимая кнопку, вы соглашаетесь на обработку персональных данных согласно
+            <a href="privacy.html">политике конфиденциальности клиники</a>.
+          </p>
+        </div>
       </div>
     </div>
   </section>
@@ -294,22 +277,6 @@
   </div>
 </footer>
 
-<script>
-  // Пока обработчик заявок не подключён, показываем это честно и предлагаем написать напрямую.
-  (function () {
-    const form = document.getElementById('services-booking-form');
-    const status = document.getElementById('services-booking-status');
-    if (!form || !status) return;
-
-    form.addEventListener('submit', function (event) {
-      event.preventDefault();
-      if (!form.reportValidity()) return;
-      status.textContent = 'Форма пока не подключена. Напишите, пожалуйста, в WhatsApp* или Telegram*.';
-      status.hidden = false;
-      status.className = 'form__status form__status--warn';
-    });
-  })();
-</script>
 
 <script>
   // Мобильное меню: раньше навигация просто скрывалась и была недоступна с телефона
