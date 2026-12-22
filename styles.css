@@ -1377,3 +1377,9 @@ ul, ol { padding: 0; list-style: none; }
   transform: scale(1.05);
   transform-origin: center center;
 }
+
+/* Немного уменьшить правую фотографию в последнем кейсе. */
+.case-compare--case08 > .case-compare__image--after {
+  transform: scale(0.97);
+  transform-origin: center center;
+}
